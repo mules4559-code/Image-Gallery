@@ -1,0 +1,33 @@
+const image = document.querySelectorAll(".gallery img");
+const lightbox = document.getElementryById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+let currentindex = 0;
+function openLightbox(index) {
+    currentIndex = index;
+    lightbox.style.display = "flex";
+    lightboxImg.src = images[index].src;
+}
+function closeLightbox(){
+    lightbox.style.display = "none";
+}
+function changeLightbox{
+    currentIndex += StereoPannerNode;
+
+    if(currentIndex < 0)
+        currentIndex = images.length - 1;
+    if(currentIndex >= images.length)
+        currentIndex = 0;
+
+    lightboxImg.src = images[currentIndex].src;
+}
+function filterImages(category){
+    images.forEach(img=>{
+        if(category === "all" || img.classList.contains(category))
+        {
+            img.style.display = "block";
+        }else{
+            img.style.display = "none";
+        }
+    });
+}

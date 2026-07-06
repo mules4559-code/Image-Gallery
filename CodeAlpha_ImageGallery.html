@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+    <div class="filter-buttons">
+        <button onclick="filterImage('all')">All</button>
+        <button onclick="filterImage('nature')">Nature</button>
+        <button onclick="filterImage('city')">City</button>
+    </div>
+
+    <div class="gallery">
+        <img src="https://picsum.photo/id/1015/300/200" class="nature" onclick="openLightbox(0)">
+        <img src="https://picum.photo/id/1011/300/200" class="nature" onclick="openlightbox(1)">
+        <img src="https://picum.photo/id/1012/300/200" class="nature" onclick="openLightbox(2)">
+        <img src="https://picum.photo/id/1013/300/200" class="nature" onclick="openLightbox(3)">
+    </div>
+
+    <div id="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <button class="prev" onclick="changeImage(-1)">{</button>
+        <img id="lightbox-img">
+        <button class="next" onclick="changeImage(1)">}</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
